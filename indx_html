@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>hammad</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">hammad</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="home-section">
+        <div class="intro-text">
+            <h1>Hi, I'm eng.mohamed kamal</h1>
+            <h2><span class="highlight">Frontend Developer</span></h2>
+            <p>I am a second-year student in the Faculty of Computers and Information at Modern Academy. Work on your project with all your energy and in a modern way so that the quality of your project keeps pace with the current era.
+            </p>
+            <div class="btn-group">
+                <button class="btn-primary">Hire Me</button>
+                <button class="btn-secondary">Let's Talk</button>
+            </div>
+            <div class="social-media">
+                <a href="#"><img src="facebook-icon.svg" alt="Facebook" /></a>
+                <a href="#"><img src="twitter-icon.svg" alt="Twitter" /></a>
+                <a href="#"><img src="linkedin-icon.svg" alt="LinkedIn" /></a>
+            </div>
+        </div>
+        <div class="intro-image">
+            <img src="" alt="mohamed kamal" />
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>About <span class="highlight">Me</span></h2>
+        <div class="about-content">
+            <div class="profile-pic">
+
+            </div>
+            <div class="about-text">
+                <h3>Frontend Developer!</h3>
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nam quam iure, provident iste optio sequi vero excepturi impedit laboriosam nisi incidunt quisquam. Quae veritatis doloribus dolorum ratione eaque sapiente qui distinctio autem voluptate. Quis
+                    eum odio ducimus neque quisquam reiciendis. Ut animi accusamus quaerat labore beatae repellat, nisi mollitia voluptatum.
+                </p>
+                <button class="btn-primary">Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="journey-section">
+        <h2>My <span class="highlight">Journey</span></h2>
+        <div class="journey-container">
+            <div class="education">
+                <h3>Education</h3>
+                <div class="journey-card">
+                    <h4>Master Degree - University</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quasi aliquam soluta vero ius.
+                    </p>
+                </div>
+                <div class="journey-card">
+                    <h4>Master Degree - University</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quasi aliquam soluta vero ius.
+                    </p>
+                </div>
+                <div class="journey-card">
+                    <h4>Master Degree - University</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quasi aliquam soluta vero ius.
+                    </p>
+                </div>
+            </div>
+            <div class="experience">
+                <h3>Experience</h3>
+                <div class="journey-card">
+                    <h4>Web Developer - Company</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quasi aliquam soluta vero ius.
+                    </p>
+                </div>
+                <div class="journey-card">
+                    <h4>Web Developer - Company</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quasi aliquam soluta vero ius.
+                    </p>
+                </div>
+                <div class="journey-card">
+                    <h4>Web Developer - Company</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quasi aliquam soluta vero ius.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>My <span class="highlight">Skills</span></h2>
+        <div class="skills-container">
+            <div class="coding-skills">
+                <h3>Coding Skills</h3>
+                <div class="skill-bar">
+                    <label>HTML</label>
+                    <div class="bar">
+                        <div class="progress html" style="width: 90%;"></div>
+                    </div>
+                    <span>90%</span>
+                </div>
+                <div class="skill-bar">
+                    <label>CSS</label>
+                    <div class="bar">
+                        <div class="progress css" style="width: 85%;"></div>
+                    </div>
+                    <span>85%</span>
+                </div>
+                <div class="skill-bar">
+                    <label>JavaScript</label>
+                    <div class="bar">
+                        <div class="progress js" style="width: 80%;"></div>
+                    </div>
+                    <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                    <label>Sql</label>
+                    <div class="bar">
+                        <div class="progress python" style="width: 75%;"></div>
+                    </div>
+                    <span>75%</span>
+                </div>
+            </div>
+            <div class="professional-skills">
+                <h3>Professional Skills</h3>
+                <div class="skill-bar">
+                    <label>Web Design</label>
+                    <div class="bar">
+                        <div class="progress webdesign" style="width: 95%;"></div>
+                    </div>
+                    <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                    <label>Web Development</label>
+                    <div class="bar">
+                        <div class="progress webdev" style="width: 87%;"></div>
+                    </div>
+                    <span>87%</span>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contact <span class="highlight">Me!</span></h2>
+        <form action="#" method="post" class="contact-form">
+            <input type="text" name="fullname" placeholder="Full Name" required />
+            <input type="email" name="email" placeholder="Email Address" required />
+            <input type="tel" name="mobile" placeholder="Mobile Number" />
+            <input type="text" name="subject" placeholder="Email Subject" />
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn-primary">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Copyright © 2023 by Codemaker | All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
